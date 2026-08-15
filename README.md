@@ -31,7 +31,7 @@ Add the package to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  m3e_progress_indicator: ^0.0.2
+  m3e_progress_indicator: ^0.0.3
 ```
 
 Import it in your Dart code:
@@ -114,6 +114,7 @@ M3ECircularWavyProgressIndicator(
 |-----------|------|---------|-------------|
 | `value` | `double?` | `null` | Progress value between 0.0 and 1.0. If null, the indicator is indeterminate. |
 | `color` | `Color?` | Theme active | Active progress line color. |
+| `valueColor` | `Animation<Color?>?` | `null` | The animation of the active progress indicator color. |
 | `backgroundColor` | `Color?` | Theme track | Background track color. |
 | `minHeight` | `double` | `4.0` | Height/thickness of the indicator. |
 | `strokeCap` | `StrokeCap` | `StrokeCap.round` | End styling of progress line and track. |
@@ -129,6 +130,7 @@ M3ECircularWavyProgressIndicator(
 |-----------|------|---------|-------------|
 | `value` | `double?` | `null` | Progress value between 0.0 and 1.0. If null, the indicator is indeterminate. |
 | `color` | `Color?` | Theme active | Active progress ring color. |
+| `valueColor` | `Animation<Color?>?` | `null` | The animation of the active progress indicator color. |
 | `backgroundColor` | `Color?` | Theme track | Background track color. |
 | `strokeWidth` | `double` | `4.0` | Thickness of the active progress path. |
 | `strokeCap` | `StrokeCap` | `StrokeCap.round` | End styling of the progress path. |
@@ -143,6 +145,7 @@ M3ECircularWavyProgressIndicator(
 |-----------|------|---------|-------------|
 | `value` | `double?` | `null` | Progress value between 0.0 and 1.0. If null, the indicator is indeterminate. |
 | `color` | `Color?` | Theme active | Active waveform color. |
+| `valueColor` | `Animation<Color?>?` | `null` | The animation of the active progress indicator color. |
 | `backgroundColor` | `Color?` | Theme track | Track color. |
 | `strokeWidth` | `double` | `4.0` | Stroke width of the active wavy line. |
 | `trackStrokeWidth` | `double` | `3.0` | Stroke width of the track. |
@@ -151,7 +154,7 @@ M3ECircularWavyProgressIndicator(
 | `wavelength` | `double` | `24.0` | Preferred wavelength of the wave. |
 | `waveSpeed` | `double` | `24.0` | Scrolling speed of the wave in pixels per second. |
 | `height` | `double` | `20.0` | Height of the container layout box. |
-| `width` | `double` | `240.0` | Width of the progress bar. |
+| `width` | `double` | `double.infinity` | Width of the progress bar. |
 | `amplitude` | `double Function(double)?` | Preset | Function returning wave amplitude based on progress. |
 
 ---
@@ -162,6 +165,7 @@ M3ECircularWavyProgressIndicator(
 |-----------|------|---------|-------------|
 | `value` | `double?` | `null` | Progress value between 0.0 and 1.0. If null, the indicator is indeterminate. |
 | `color` | `Color?` | Theme active | Active waveform color. |
+| `valueColor` | `Animation<Color?>?` | `null` | The animation of the active progress indicator color. |
 | `backgroundColor` | `Color?` | Theme track | Track color. |
 | `strokeWidth` | `double` | `4.0` | Stroke width of the active wavy line. |
 | `trackStrokeWidth` | `double` | `4.0` | Stroke width of the track. |
