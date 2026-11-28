@@ -1,3 +1,7 @@
+## 1.0.1
+
+- progress-indicator: paint the complete track from the left edge at zero progress in `M3ELinearWavyProgressIndicator` (contributed by [Hsukqi Lee](https://github.com/HsukqiLee))
+
 ## 1.0.0
 
 - pubspec: migrate to standalone material_ui package for flutter 3.47
