@@ -1,4 +1,5 @@
 # Files and directories to ignore when publishing to pub.dev
+build/
 docs/
 example/build/
 .idea/
